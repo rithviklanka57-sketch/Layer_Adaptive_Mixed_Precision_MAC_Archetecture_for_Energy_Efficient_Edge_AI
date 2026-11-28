@@ -1,0 +1,1 @@
+# Layer_Adaptive_Mixed_Precision_MAC_Archetecture_for_Energy_Efficient_Edge_AI
