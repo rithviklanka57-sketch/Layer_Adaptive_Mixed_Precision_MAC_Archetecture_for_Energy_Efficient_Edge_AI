@@ -1,0 +1,189 @@
+$date
+	Sun Nov 29 00:50:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module int4_mac_verify_tb $end
+$var wire 32 ! acc [31:0] $end
+$var reg 4 " a [3:0] $end
+$var reg 4 # b [3:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % enable $end
+$var reg 1 & reset $end
+$var integer 32 ' errors [31:0] $end
+$scope module uut $end
+$var wire 4 ( a [3:0] $end
+$var wire 4 ) b [3:0] $end
+$var wire 1 $ clk $end
+$var wire 1 % enable $end
+$var wire 1 & reset $end
+$var wire 8 * product [7:0] $end
+$var wire 8 + b_extended [7:0] $end
+$var wire 8 , a_extended [7:0] $end
+$var reg 32 - acc [31:0] $end
+$upscope $end
+$scope task check_result $end
+$var integer 32 . expected [31:0] $end
+$upscope $end
+$scope task run_test $end
+$var integer 32 / av [31:0] $end
+$var integer 32 0 bv [31:0] $end
+$var integer 32 1 en [31:0] $end
+$var integer 32 2 expected [31:0] $end
+$var integer 32 3 rst [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1 3
+b0 2
+b0 1
+b0 0
+b0 /
+bx .
+bx -
+b0 ,
+b0 +
+b0 *
+b0 )
+b0 (
+b0 '
+1&
+0%
+0$
+b0 #
+b0 "
+bx !
+$end
+#5
+b0 !
+b0 -
+1$
+#10
+0$
+#15
+1$
+#16
+b1111 2
+b0 3
+b1 1
+b11 0
+b101 /
+b0 .
+#20
+0&
+1%
+b1111 *
+b11 +
+b11 #
+b11 )
+b101 ,
+b101 "
+b101 (
+0$
+#25
+b1111 !
+b1111 -
+1$
+#26
+b11 2
+b100 0
+b11111111111111111111111111111101 /
+b1111 .
+#30
+b100 +
+b100 #
+b100 )
+b11110100 *
+b11111101 ,
+b1101 "
+b1101 (
+0$
+#35
+b11 !
+b11 -
+1$
+#36
+b1101 2
+b11111111111111111111111111111110 0
+b11111111111111111111111111111011 /
+b11 .
+#40
+b11111110 +
+b1110 #
+b1110 )
+b1010 *
+b11111011 ,
+b1011 "
+b1011 (
+0$
+#45
+b1101 !
+b1101 -
+1$
+#46
+b0 1
+b111 0
+b111 /
+b1101 .
+#50
+0%
+b111 +
+b111 #
+b111 )
+b110001 *
+b111 ,
+b111 "
+b111 (
+0$
+#55
+1$
+#56
+b1001101 2
+b1 1
+b11111111111111111111111111111000 0
+b11111111111111111111111111111000 /
+#60
+1%
+b11111000 +
+b1000 #
+b1000 )
+b1000000 *
+b11111000 ,
+b1000 "
+b1000 (
+0$
+#65
+b1001101 !
+b1001101 -
+1$
+#66
+b0 2
+b1 3
+b111 0
+b111 /
+b1001101 .
+#70
+1&
+b111 +
+b111 #
+b111 )
+b110001 *
+b111 ,
+b111 "
+b111 (
+0$
+#75
+b0 !
+b0 -
+1$
+#76
+b0 .
