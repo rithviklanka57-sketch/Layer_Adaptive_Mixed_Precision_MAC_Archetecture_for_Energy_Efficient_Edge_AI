@@ -5,8 +5,7 @@ module mac_unit (
     input signed [3:0] a,
     input signed [3:0] b,
     output reg signed [31:0] acc
-);
-
+);  
     wire signed [7:0] product;
 
     assign product = a * b;
